@@ -1,7 +1,7 @@
 import os
 from datetime import datetime, date
 from docx import Document
-from docxtpl import DocxTemplate
+from docform import DocxTemplate
 from abstra.tasks import get_trigger_task, send_task
 from abstra.common import get_persistent_dir
 import pypandoc
